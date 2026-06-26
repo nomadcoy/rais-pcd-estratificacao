@@ -45,7 +45,7 @@ Analista de Dados / Dev Full Stack
 
 ## Como executar o projeto
 
-git clone https://github.com/SEU_USUARIO/rais-pcd-estratificacao.git
+git clone https://github.com/nomadcoy/rais-pcd-estratificacao.git
 cd rais-pcd-estratificacao
 
 pip install -r requirements.txt
