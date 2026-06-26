@@ -1,10 +1,10 @@
-# 📊 RAIS PcD — Estratificação do Trabalho Formal no Brasil
+# RAIS PcD — Estratificação do Trabalho Formal no Brasil
 
 Este projeto analisa padrões de estratificação salarial e ocupacional de trabalhadores com deficiência no mercado formal brasileiro, utilizando microdados administrativos da RAIS.
 
 ---
 
-## 🎯 Objetivo
+## Objetivo
 
 Investigar como o tipo de deficiência e o porte empresarial influenciam:
 
@@ -14,7 +14,7 @@ Investigar como o tipo de deficiência e o porte empresarial influenciam:
 
 ---
 
-## ⚙️ Pipeline analítico
+## Pipeline analítico
 
 O projeto é totalmente reprodutível e estruturado em etapas:
 
