@@ -1,0 +1,42 @@
+# ==========================
+# DADOS
+# ==========================
+
+dados_brutos/*
+dados_tratados/*
+
+# mantém apenas o README das pastas
+!dados_brutos/README.md
+!dados_tratados/README.md
+
+# bases
+*.parquet
+*.feather
+*.COMT
+
+# ==========================
+# PYTHON
+# ==========================
+
+__pycache__/
+*.pyc
+
+# ==========================
+# VS CODE
+# ==========================
+
+.vscode/
+
+# ==========================
+# AMBIENTE
+# ==========================
+
+venv/
+.env
+
+# ==========================
+# SISTEMA
+# ==========================
+
+.DS_Store
+Thumbs.db
